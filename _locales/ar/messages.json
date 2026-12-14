@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Wamda - ومضة",
+    "description": "Extension name in Arabic"
+  },
+  "extShortName": {
+    "message": "ومضة",
+    "description": "Short extension name"
+  },
+  "extDescription": {
+    "message": "جزيرة الذكر العائمة — 500 ذكر يومي وتذكير صوتي هادئ بالصلاة على النبي ﷺ أثناء التصفح.",
+    "description": "Extension description in Arabic"
+  }
+}

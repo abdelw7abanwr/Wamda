@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Wamda - ومضة",
+    "description": "Extension name in English"
+  },
+  "extShortName": {
+    "message": "Wamda",
+    "description": "Short extension name"
+  },
+  "extDescription": {
+    "message": "Floating Dhikr Island — 500 daily remembrances and serene voiced Salawat reminders upon Prophet Muhammad ﷺ while browsing.",
+    "description": "Extension description in English"
+  }
+}

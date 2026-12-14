@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wamda - ومضة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card" id="popup-card" aria-label="Wamda Settings">
+    <header class="header">
+      <div class="brand-row">
+        <span class="spark-dot" aria-hidden="true"></span>
+        <h1 class="brand-title" id="brand-title">
+          <span>ومضة</span>
+          <span class="brand-sep" aria-hidden="true">—</span>
+          <span class="brand-latin" dir="ltr">Wamda</span>
+        </h1>
+      </div>
+      <p class="subtitle" id="subtitle">جزيرة الذكر العائمة • 500 ذكر</p>
+    </header>
+
+    <section class="control-group" id="island-group">
+      <label class="toggle-row" for="toggle-enabled">
+        <span class="toggle-label" id="label-island">تفعيل الجزيرة العائمة</span>
+        <span class="ios-switch">
+          <input
+            type="checkbox"
+            id="toggle-enabled"
+            class="ios-switch-input"
+            role="switch"
+            aria-checked="true"
+            checked
+          >
+          <span class="ios-switch-track" aria-hidden="true">
+            <span class="ios-switch-thumb"></span>
+          </span>
+        </span>
+      </label>
+    </section>
+
+    <section class="control-group salawat-section" id="salawat-section" aria-labelledby="salawat-heading">
+      <label class="toggle-row" for="toggle-salawat">
+        <span class="toggle-title-wrap">
+          <span class="mini-spark" aria-hidden="true"></span>
+          <span class="toggle-label" id="salawat-heading">تذكير الصلاة على النبي ﷺ</span>
+        </span>
+        <span class="ios-switch">
+          <input
+            type="checkbox"
+            id="toggle-salawat"
+            class="ios-switch-input"
+            role="switch"
+            aria-checked="true"
+            checked
+          >
+          <span class="ios-switch-track" aria-hidden="true">
+            <span class="ios-switch-thumb"></span>
+          </span>
+        </span>
+      </label>
+
+      <div class="salawat-details" id="salawat-details">
+        <div class="divider" aria-hidden="true"></div>
+
+        <label class="toggle-row toggle-row-compact" for="toggle-sound">
+          <span class="sound-label-wrap">
+            <svg class="sound-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <span class="toggle-sublabel" id="label-sound">صوت الصلاة على النبي ﷺ</span>
+          </span>
+          <span class="ios-switch ios-switch-sm">
+            <input
+              type="checkbox"
+              id="toggle-sound"
+              class="ios-switch-input"
+              role="switch"
+              aria-checked="true"
+              checked
+            >
+            <span class="ios-switch-track" aria-hidden="true">
+              <span class="ios-switch-thumb"></span>
+            </span>
+          </span>
+        </label>
+
+        <div class="interval-block">
+          <div class="section-header">
+            <span class="section-title" id="interval-heading">تكرار التذكير</span>
+            <span id="interval-readout" class="interval-readout">كل 15 دقيقة</span>
+          </div>
+
+          <div class="segmented-control" id="interval-selector" role="radiogroup" aria-labelledby="interval-heading">
+            <button type="button" class="segment-btn" role="radio" aria-checked="false" data-interval="5">5</button>
+            <button type="button" class="segment-btn" role="radio" aria-checked="false" data-interval="10">10</button>
+            <button type="button" class="segment-btn is-active" role="radio" aria-checked="true" data-interval="15">15</button>
+            <button type="button" class="segment-btn" role="radio" aria-checked="false" data-interval="30">30</button>
+            <button type="button" class="segment-btn" role="radio" aria-checked="false" data-interval="60">60</button>
+          </div>
+          <p class="interval-hint" id="interval-hint">بالدقائق — يظهر التذكير أعلى الصفحة مع الصوت</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="actions">
+      <button type="button" id="test-reminder-btn" class="primary-btn">
+        <span class="btn-spark" aria-hidden="true"></span>
+        <span id="test-btn-label">تجربة الومضة الآن</span>
+      </button>
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
